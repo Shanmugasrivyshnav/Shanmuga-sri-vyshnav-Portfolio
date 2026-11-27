@@ -33,6 +33,9 @@ export const Logo = styled.img`
 
   &:hover {
     transform: scale(1.05);
+    @media (max-width: 760px) {
+      transform: scale(1.05);
+    }
   }
 
   @media (max-width: 480px) {

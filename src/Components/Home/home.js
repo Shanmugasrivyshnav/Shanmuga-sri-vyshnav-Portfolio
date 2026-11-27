@@ -149,10 +149,17 @@ const Home = () => {
       </HomeContent>
       <HeroVisual>
         <HeroCircle>
-          <ProfilePicture
-            src="https://res.cloudinary.com/dhdmdsvy1/image/upload/v1767538938/banner-image_shanmukha_png_xiw0dz.png"
-            alt="shanmukha picture"
-          />
+          {/*
+            <ProfilePicture
+              src="https://res.cloudinary.com/dhdmdsvy1/image/upload/v1767538938/banner-image_shanmukha_png_xiw0dz.png"
+              alt="shanmukha picture"
+            />*/}
+          {
+            <ProfilePicture
+              src="https://res.cloudinary.com/dhdmdsvy1/image/upload/v1795791093/Picsart_26-11-26_11-07-59-567_avcuug.jpg"
+              alt="shanmukha picture"
+            />
+          }
         </HeroCircle>
       </HeroVisual>
     </HomeSection>

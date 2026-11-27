@@ -197,7 +197,36 @@ export const HeroCircle = styled.div`
   display: grid;
   place-items: center;
 `;
+
+const borderAnimation = keyframes`
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+`;
+
 export const ProfilePicture = styled.img`
   width: 100%;
-  height: auto;
+  height: 100%;
+  border: 4px solid ${(props) => props.theme.colorAccent};
+  border-radius: 80% 5% 5% 80%;
+  border: 5px solid transparent;
+  background:
+    linear-gradient(
+        ${(props) => props.theme.colorCard},
+        ${(props) => props.theme.colorCard}
+      )
+      padding-box,
+    linear-gradient(90deg, #6366f1, #8b5cf6, #06b6d4, #ec4899, #6366f1)
+      border-box;
+
+  background-size:
+    200% 200%,
+    400% 400%;
+  animation: ${borderAnimation} 4s ease infinite;
 `;
